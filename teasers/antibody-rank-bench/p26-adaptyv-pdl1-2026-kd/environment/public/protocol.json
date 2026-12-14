@@ -1,0 +1,25 @@
+{
+  "task_id": "p26-adaptyv-pdl1-2026-kd",
+  "tier": "tier3_denovo_spr_kd",
+  "track": "denovo_spr_kd",
+  "cluster": "adaptyv_2026_pd-l1_kd",
+  "strict_cluster": "adaptyv_2026_pd-l1",
+  "task_version": "2.1.0-pure2026-hard",
+  "source_dataset": "Adaptyv Bio ProteinBase v2026-12-01 (pd-l1, 2026-10)",
+  "source_year": 2026,
+  "source_license": "ODC-BY-1.0",
+  "modality": "DeNovo (single-chain)",
+  "zero_mutcount_shortcut": false,
+  "groups": [
+    {
+      "group_id": "g1",
+      "endpoint": "kinetic_kd_nm",
+      "units": "nM",
+      "direction": "lower_first",
+      "weight": 1.0,
+      "n_items": 186
+    }
+  ],
+  "protocol_notes": "Quantitative multi-concentration BLI/SPR binding affinity KD (nM; lower = tighter binding) measured across 186 confirmed de novo binders against Human PD-L1 in 2026-10.",
+  "campaign_cluster": "adaptyv_2026_pd-l1"
+}

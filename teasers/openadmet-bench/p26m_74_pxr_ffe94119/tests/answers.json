@@ -1,0 +1,76 @@
+{
+  "task_id": "p26m_74_pxr_ffe94119",
+  "endpoint": "PXR_pEC50",
+  "unit": "pEC50",
+  "direction": "lower_better",
+  "source": "OpenADMET-Octant PXR 2026",
+  "unblind_date": "2026-07-27",
+  "parent_smiles": "Cc1ccc(NS(=O)(=O)CCNC(=O)Nc2ccn(-c3ccc(C#N)cc3Cl)n2)cc1F",
+  "parent_y": 5.83,
+  "candidates": [
+    {
+      "candidate_id": "cand_1",
+      "smiles": "O=C(NCCS(=O)(=O)Nc1ccccc1)Nc1ccn(-c2ccccc2C(F)(F)F)n1",
+      "ik14": "NGUMOZNITYCJGF",
+      "y_true": 6.75,
+      "is_winner": false,
+      "sim_to_parent": 0.481
+    },
+    {
+      "candidate_id": "cand_2",
+      "smiles": "O=C(NCCS(=O)(=O)Nc1ccccc1)Nc1ccn(-c2ccccc2Cl)n1",
+      "ik14": "AVTCWHYPQDBLCG",
+      "y_true": 6.44,
+      "is_winner": false,
+      "sim_to_parent": 0.5616
+    },
+    {
+      "candidate_id": "cand_3",
+      "smiles": "Cc1ccc(NS(=O)(=O)CCNC(=O)Nc2ccn(-c3ccccc3)n2)cc1F",
+      "ik14": "IJEYSVPOSBTGJK",
+      "y_true": 4.88,
+      "is_winner": false,
+      "sim_to_parent": 0.6667
+    },
+    {
+      "candidate_id": "cand_4",
+      "smiles": "N#Cc1cc(F)ccc1-n1ccc(NC(=O)NCCS(=O)(=O)Nc2ccccn2)n1",
+      "ik14": "SXXPSQHXVBZGFB",
+      "y_true": 3.8,
+      "is_winner": true,
+      "sim_to_parent": 0.5181
+    },
+    {
+      "candidate_id": "cand_5",
+      "smiles": "Cc1ccc(NS(=O)(=O)CCNC(=O)Nc2ccn(-c3ccccc3Cl)n2)cc1F",
+      "ik14": "JWGGVPCDAXNDKK",
+      "y_true": 6.165,
+      "is_winner": false,
+      "sim_to_parent": 0.7714
+    },
+    {
+      "candidate_id": "cand_6",
+      "smiles": "O=C(NCCS(=O)(=O)Nc1ccccc1)Nc1ccn(Cc2ccc(F)cc2)n1",
+      "ik14": "ZHIAIEHGKQCKIB",
+      "y_true": 6.1,
+      "is_winner": false,
+      "sim_to_parent": 0.4321
+    },
+    {
+      "candidate_id": "cand_7",
+      "smiles": "N#Cc1ccc(-n2ccc(NC(=O)NCCS(=O)(=O)Nc3ccccc3)n2)c(F)c1",
+      "ik14": "UUFANUQZEIXAIL",
+      "y_true": 5.075,
+      "is_winner": false,
+      "sim_to_parent": 0.6849
+    },
+    {
+      "candidate_id": "cand_8",
+      "smiles": "O=C(NCCS(=O)(=O)Nc1ccccc1)Nc1ccn(C2CCCCC2)n1",
+      "ik14": "GQYUWLZNMAPXLB",
+      "y_true": 6.25,
+      "is_winner": false,
+      "sim_to_parent": 0.3855
+    }
+  ]
+}

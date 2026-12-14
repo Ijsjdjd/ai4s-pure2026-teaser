@@ -1,0 +1,31 @@
+{
+  "task_id": "p26-epi3d-01-13br-fab",
+  "task_version": "1.0.0-pure2026-3d-epitope",
+  "tier": "tier4_unbound_3d_epitope_docking",
+  "modality": "Fab Fv (paired VH + VL)",
+  "n_antigen_residues": 272,
+  "antibody_chains": [
+    "H",
+    "L"
+  ],
+  "antibody_lengths": {
+    "H": 121,
+    "L": 102
+  },
+  "coordinate_frame": "INDEPENDENT (random SO(3) rotation + >120A separation; both monomers are unbound)",
+  "submission_file": "epitope_predictions.json",
+  "submission_schema": {
+    "residue_scores": [
+      {
+        "res_id": "int (1..N_antigen, all residues exactly once)",
+        "score": "float (higher = more likely epitope)"
+      }
+    ],
+    "top_poses": [
+      {
+        "rank": "int (1..5)",
+        "epitope_res_ids": "list[int] (6..40 unique antigen residue IDs forming predicted epitope patch)"
+      }
+    ]
+  }
+}

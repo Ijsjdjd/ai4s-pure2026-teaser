@@ -1,0 +1,1986 @@
+{
+  "task_id": "p26-spid-ab02-pdl1-kd-k1",
+  "tier": "tier2_mutation_and_tradeoff",
+  "track": "mutation_k1_co_crystal_kd",
+  "task_version": "3.0.0",
+  "groups": [
+    {
+      "group_id": "g1",
+      "endpoint": "single_molecule_kd_nm",
+      "direction": "lower_first",
+      "sep_mode": "ratio_2.0",
+      "weight": 1.0,
+      "chance_threshold_95": 0.07502,
+      "items": [
+        {
+          "item_id": "exp_77f2d0a537ba",
+          "value_exact": "17.5326"
+        },
+        {
+          "item_id": "exp_35658fbf015e",
+          "value_exact": "0.31"
+        },
+        {
+          "item_id": "exp_853d95ed6252",
+          "value_exact": "79.4236"
+        },
+        {
+          "item_id": "exp_642dd0f0a22d",
+          "value_exact": "122.1416"
+        },
+        {
+          "item_id": "exp_f788d8bf8604",
+          "value_exact": "13.3829"
+        },
+        {
+          "item_id": "exp_55569feb2bb7",
+          "value_exact": "2.3515"
+        },
+        {
+          "item_id": "exp_946a4a25c69b",
+          "value_exact": "0.1939"
+        },
+        {
+          "item_id": "exp_d7033f76dd77",
+          "value_exact": "132.4859"
+        },
+        {
+          "item_id": "exp_a2615669d87e",
+          "value_exact": "1.2263"
+        },
+        {
+          "item_id": "exp_108bf9244dd5",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_164e177c9721",
+          "value_exact": "15.2995"
+        },
+        {
+          "item_id": "exp_e45eb0173b5f",
+          "value_exact": "61.6946"
+        },
+        {
+          "item_id": "exp_9e3368bb23e9",
+          "value_exact": "0.4001"
+        },
+        {
+          "item_id": "exp_68bb2ad50120",
+          "value_exact": "0.6028"
+        },
+        {
+          "item_id": "exp_51b19b993e62",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_3822d9693a85",
+          "value_exact": "3.0164"
+        },
+        {
+          "item_id": "exp_0a45e868e274",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_9f50eef3719a",
+          "value_exact": "0.3334"
+        },
+        {
+          "item_id": "exp_7a9cefaa83b4",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_bbb0642fed00",
+          "value_exact": "13.9661"
+        },
+        {
+          "item_id": "exp_d33ac1e289df",
+          "value_exact": "9.7298"
+        },
+        {
+          "item_id": "exp_e6b732053cdd",
+          "value_exact": "53.849"
+        },
+        {
+          "item_id": "exp_5d5d038e22af",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_10f02ce2d056",
+          "value_exact": "119.759"
+        },
+        {
+          "item_id": "exp_c5145fc3058d",
+          "value_exact": "35.5466"
+        },
+        {
+          "item_id": "exp_f4f696121197",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_69327ff4ed46",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_84267a3b01cb",
+          "value_exact": "43.633"
+        },
+        {
+          "item_id": "exp_84491924e901",
+          "value_exact": "19.3619"
+        },
+        {
+          "item_id": "exp_c16b324a8265",
+          "value_exact": "16.5202"
+        },
+        {
+          "item_id": "exp_603c81e8104f",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_39f102c84f6f",
+          "value_exact": "14.8778"
+        },
+        {
+          "item_id": "exp_9edf1fa70b4c",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_a58d5f0eec2c",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_eede3f6305a7",
+          "value_exact": "3.9734"
+        },
+        {
+          "item_id": "exp_523442c1feb0",
+          "value_exact": "2.2637"
+        },
+        {
+          "item_id": "exp_c1d3a7fe51a3",
+          "value_exact": "3.913"
+        },
+        {
+          "item_id": "exp_13a9bdd9e047",
+          "value_exact": "10.4438"
+        },
+        {
+          "item_id": "exp_c8203acc9a00",
+          "value_exact": "1.1844"
+        },
+        {
+          "item_id": "exp_d75dafec96ff",
+          "value_exact": "2.1723"
+        },
+        {
+          "item_id": "exp_ade61812b200",
+          "value_exact": "0.1837"
+        },
+        {
+          "item_id": "exp_698c619cae5a",
+          "value_exact": "47.5409"
+        },
+        {
+          "item_id": "exp_14c9bec49a5b",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_bfd18f4537e5",
+          "value_exact": "0.1237"
+        },
+        {
+          "item_id": "exp_75f65091b446",
+          "value_exact": "0.1955"
+        },
+        {
+          "item_id": "exp_c6a9e3c3f285",
+          "value_exact": "26.2064"
+        },
+        {
+          "item_id": "exp_858c07b947aa",
+          "value_exact": "44.2127"
+        },
+        {
+          "item_id": "exp_0cd361996e1c",
+          "value_exact": "0.9431"
+        },
+        {
+          "item_id": "exp_23382bd02a2f",
+          "value_exact": "1.0944"
+        },
+        {
+          "item_id": "exp_e3414f9033d4",
+          "value_exact": "46.4481"
+        },
+        {
+          "item_id": "exp_4a5dc244476d",
+          "value_exact": "0.2604"
+        },
+        {
+          "item_id": "exp_c7f548187e9d",
+          "value_exact": "5.9747"
+        },
+        {
+          "item_id": "exp_7461dc72dca2",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_c90f9671219d",
+          "value_exact": "0.252"
+        },
+        {
+          "item_id": "exp_16ef773be507",
+          "value_exact": "19.5592"
+        },
+        {
+          "item_id": "exp_566b4721e08f",
+          "value_exact": "0.0777"
+        },
+        {
+          "item_id": "exp_3fa839cf97fd",
+          "value_exact": "10.1572"
+        },
+        {
+          "item_id": "exp_f943ef7d5908",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_fdbfccdd4385",
+          "value_exact": "63.3533"
+        },
+        {
+          "item_id": "exp_0e1e0667d35c",
+          "value_exact": "0.5003"
+        },
+        {
+          "item_id": "exp_d0492705616d",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_0be5e427648f",
+          "value_exact": "0.1954"
+        },
+        {
+          "item_id": "exp_d5768ad14b68",
+          "value_exact": "2184.0828"
+        },
+        {
+          "item_id": "exp_5d1bb376cb45",
+          "value_exact": "0.9275"
+        },
+        {
+          "item_id": "exp_0f511fcb8a3d",
+          "value_exact": "50.5245"
+        },
+        {
+          "item_id": "exp_9605ffdf5270",
+          "value_exact": "0.2115"
+        },
+        {
+          "item_id": "exp_82cd631c2bfd",
+          "value_exact": "10.3421"
+        },
+        {
+          "item_id": "exp_fad5e99eceaf",
+          "value_exact": "2.1871"
+        },
+        {
+          "item_id": "exp_1fbe3c67a61c",
+          "value_exact": "0.3212"
+        },
+        {
+          "item_id": "exp_c2cce8b03dc4",
+          "value_exact": "35.7835"
+        },
+        {
+          "item_id": "exp_819c3e4f4142",
+          "value_exact": "407.9886"
+        },
+        {
+          "item_id": "exp_8c72ff2f6ced",
+          "value_exact": "21.5815"
+        },
+        {
+          "item_id": "exp_3c3f62e08cde",
+          "value_exact": "184.4749"
+        },
+        {
+          "item_id": "exp_3aed288772a8",
+          "value_exact": "1.9778"
+        },
+        {
+          "item_id": "exp_ff2701df3830",
+          "value_exact": "0.3152"
+        },
+        {
+          "item_id": "exp_f4adadb344ff",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_6684d6fe05f2",
+          "value_exact": "63.1501"
+        },
+        {
+          "item_id": "exp_5a2f8285d351",
+          "value_exact": "3.2722"
+        },
+        {
+          "item_id": "exp_de32663f4746",
+          "value_exact": "192.9939"
+        },
+        {
+          "item_id": "exp_d25919c09615",
+          "value_exact": "2.8192"
+        },
+        {
+          "item_id": "exp_e6981fc54115",
+          "value_exact": "1.8068"
+        },
+        {
+          "item_id": "exp_55467d497289",
+          "value_exact": "0.083"
+        },
+        {
+          "item_id": "exp_e361a655e296",
+          "value_exact": "5.8276"
+        },
+        {
+          "item_id": "exp_d7af75643d55",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_eabd406700e7",
+          "value_exact": "69.7475"
+        },
+        {
+          "item_id": "exp_ae38ede75761",
+          "value_exact": "11.9752"
+        },
+        {
+          "item_id": "exp_ed21c003083c",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_1928cd31b987",
+          "value_exact": "5.2624"
+        },
+        {
+          "item_id": "exp_d9fc06eb21f2",
+          "value_exact": "1.0216"
+        },
+        {
+          "item_id": "exp_800bebeb8a9d",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_180ca9776ba9",
+          "value_exact": "0.9342"
+        },
+        {
+          "item_id": "exp_c4e6f8ce0877",
+          "value_exact": "21.0041"
+        },
+        {
+          "item_id": "exp_28f66da12f8e",
+          "value_exact": "2.4029"
+        },
+        {
+          "item_id": "exp_4700a3dc47e4",
+          "value_exact": "18.7288"
+        },
+        {
+          "item_id": "exp_f98ac76ce73b",
+          "value_exact": "1.5488"
+        },
+        {
+          "item_id": "exp_ada92e78ce9a",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_6f216054eb87",
+          "value_exact": "14.9468"
+        },
+        {
+          "item_id": "exp_27f3528ccd4a",
+          "value_exact": "0.31"
+        },
+        {
+          "item_id": "exp_f722b1a1c2bd",
+          "value_exact": "6.469"
+        },
+        {
+          "item_id": "exp_8d66a6637efc",
+          "value_exact": "0.4541"
+        },
+        {
+          "item_id": "exp_b18063805757",
+          "value_exact": "0.2569"
+        },
+        {
+          "item_id": "exp_dce0cd2b6320",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_8467e933f27b",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_1f9d8642610b",
+          "value_exact": "0.3545"
+        },
+        {
+          "item_id": "exp_7213fdc6a41a",
+          "value_exact": "6.4065"
+        },
+        {
+          "item_id": "exp_1edcbe52585a",
+          "value_exact": "0.2267"
+        },
+        {
+          "item_id": "exp_99172bf0efb4",
+          "value_exact": "11.6293"
+        },
+        {
+          "item_id": "exp_fbc552b5cb21",
+          "value_exact": "0.7973"
+        },
+        {
+          "item_id": "exp_8e9b4bfbf911",
+          "value_exact": "80.474"
+        },
+        {
+          "item_id": "exp_12568b383d9d",
+          "value_exact": "23.4263"
+        },
+        {
+          "item_id": "exp_49ba0e478987",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_474bc0ac3ae9",
+          "value_exact": "27.76"
+        },
+        {
+          "item_id": "exp_86247c3bd498",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_0c038c58a708",
+          "value_exact": "0.0994"
+        },
+        {
+          "item_id": "exp_78cd2561b902",
+          "value_exact": "14.4209"
+        },
+        {
+          "item_id": "exp_0b7143339468",
+          "value_exact": "2.7762"
+        },
+        {
+          "item_id": "exp_527abb7f4679",
+          "value_exact": "0.2533"
+        },
+        {
+          "item_id": "exp_623307b17ac0",
+          "value_exact": "0.5717"
+        },
+        {
+          "item_id": "exp_94d5da98e519",
+          "value_exact": "23.5941"
+        },
+        {
+          "item_id": "exp_159d6fccb5ce",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_1d5aa1d530c3",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_d4d195e9e2f6",
+          "value_exact": "0.8673"
+        },
+        {
+          "item_id": "exp_61f23b4ce8f1",
+          "value_exact": "1.17"
+        },
+        {
+          "item_id": "exp_b9b7dde0b577",
+          "value_exact": "1.8068"
+        },
+        {
+          "item_id": "exp_75f833a80471",
+          "value_exact": "0.7093"
+        },
+        {
+          "item_id": "exp_9c00409b17de",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_1f79961ce529",
+          "value_exact": "0.4697"
+        },
+        {
+          "item_id": "exp_c1d05c964719",
+          "value_exact": "2.0699"
+        },
+        {
+          "item_id": "exp_39e31f73f26f",
+          "value_exact": "1.1736"
+        },
+        {
+          "item_id": "exp_869bd0bd2740",
+          "value_exact": "70.8654"
+        },
+        {
+          "item_id": "exp_bbdb341cdf79",
+          "value_exact": "1.2401"
+        },
+        {
+          "item_id": "exp_8cfb5178b6e3",
+          "value_exact": "0.1409"
+        },
+        {
+          "item_id": "exp_73d3ae1f9179",
+          "value_exact": "0.2831"
+        },
+        {
+          "item_id": "exp_56f7da1b8a7c",
+          "value_exact": "88.6861"
+        },
+        {
+          "item_id": "exp_54cdf9db1e0c",
+          "value_exact": "1.0039"
+        },
+        {
+          "item_id": "exp_f61bb6d04ce2",
+          "value_exact": "20.4976"
+        },
+        {
+          "item_id": "exp_9e455bbbe76c",
+          "value_exact": "296.2617"
+        },
+        {
+          "item_id": "exp_cb811ef9e0c2",
+          "value_exact": "0.7194"
+        },
+        {
+          "item_id": "exp_30d98f869970",
+          "value_exact": "12.8784"
+        },
+        {
+          "item_id": "exp_4e1bf3e1bb11",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_8060c0f5ccfc",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_8891e0cc4e53",
+          "value_exact": "181.2239"
+        },
+        {
+          "item_id": "exp_db043094a001",
+          "value_exact": "3.7115"
+        },
+        {
+          "item_id": "exp_6c71de3e7120",
+          "value_exact": "42.5296"
+        },
+        {
+          "item_id": "exp_eab6c5ac2297",
+          "value_exact": "7.4764"
+        },
+        {
+          "item_id": "exp_59407e57351b",
+          "value_exact": "55.8168"
+        },
+        {
+          "item_id": "exp_713b6459bbd5",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_805d3a063f61",
+          "value_exact": "2.8167"
+        },
+        {
+          "item_id": "exp_dd4f021be9b0",
+          "value_exact": "1.321"
+        },
+        {
+          "item_id": "exp_541dca2b2d37",
+          "value_exact": "12.0877"
+        },
+        {
+          "item_id": "exp_577155588815",
+          "value_exact": "157.3955"
+        },
+        {
+          "item_id": "exp_17a73c71ea0d",
+          "value_exact": "52.2957"
+        },
+        {
+          "item_id": "exp_a59d761d8ae0",
+          "value_exact": "5.472"
+        },
+        {
+          "item_id": "exp_1bd0fa94a601",
+          "value_exact": "23.7947"
+        },
+        {
+          "item_id": "exp_1ee5f48aff3a",
+          "value_exact": "21.9128"
+        },
+        {
+          "item_id": "exp_eaca3d99ed1f",
+          "value_exact": "18.8071"
+        },
+        {
+          "item_id": "exp_1bc84e680c75",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_bb58a556d858",
+          "value_exact": "41.2325"
+        },
+        {
+          "item_id": "exp_04905426217d",
+          "value_exact": "5.194"
+        },
+        {
+          "item_id": "exp_547dc6887a6a",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_ac27a3cd0c5d",
+          "value_exact": "3.7735"
+        },
+        {
+          "item_id": "exp_198ee4a2a9ab",
+          "value_exact": "0.0738"
+        },
+        {
+          "item_id": "exp_ae61e9745778",
+          "value_exact": "24.7932"
+        },
+        {
+          "item_id": "exp_a0a09c26a2c0",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_e66769c99cb8",
+          "value_exact": "27.4412"
+        },
+        {
+          "item_id": "exp_13fd9ee11e8c",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_0429a3bb601a",
+          "value_exact": "167.7738"
+        },
+        {
+          "item_id": "exp_6d36951be5ce",
+          "value_exact": "13.2606"
+        },
+        {
+          "item_id": "exp_0adab59ef2be",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_7533054c2314",
+          "value_exact": "418.9765"
+        },
+        {
+          "item_id": "exp_d5220761269f",
+          "value_exact": "28.6703"
+        },
+        {
+          "item_id": "exp_644c532d9991",
+          "value_exact": "1.5847"
+        },
+        {
+          "item_id": "exp_63fd26e4b468",
+          "value_exact": "56.7051"
+        },
+        {
+          "item_id": "exp_97aaf6ec05f5",
+          "value_exact": "35.0838"
+        },
+        {
+          "item_id": "exp_42c82340d51f",
+          "value_exact": "3.7182"
+        },
+        {
+          "item_id": "exp_d0eb2548edcf",
+          "value_exact": "11.6364"
+        },
+        {
+          "item_id": "exp_c40b2e02bd35",
+          "value_exact": "42.6073"
+        },
+        {
+          "item_id": "exp_4ed93c2a7ec0",
+          "value_exact": "0.2471"
+        },
+        {
+          "item_id": "exp_0c82a825eaba",
+          "value_exact": "0.4598"
+        },
+        {
+          "item_id": "exp_d9b9ad47ed76",
+          "value_exact": "0.158"
+        },
+        {
+          "item_id": "exp_937a854a2bd0",
+          "value_exact": "56.032"
+        },
+        {
+          "item_id": "exp_2c81c3bab993",
+          "value_exact": "7.8255"
+        },
+        {
+          "item_id": "exp_9b5d57cdcdfc",
+          "value_exact": "3.7084"
+        },
+        {
+          "item_id": "exp_92e9a91103eb",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_82b3155d5e8f",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_7f3428d56517",
+          "value_exact": "60.3349"
+        },
+        {
+          "item_id": "exp_cc8e9d871552",
+          "value_exact": "8.0661"
+        },
+        {
+          "item_id": "exp_01df4ca4d37c",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_bad1f58aeb3b",
+          "value_exact": "0.2589"
+        },
+        {
+          "item_id": "exp_e7ba4fa73a03",
+          "value_exact": "2.3983"
+        },
+        {
+          "item_id": "exp_d8d979e1defb",
+          "value_exact": "7.3779"
+        },
+        {
+          "item_id": "exp_719d500d7170",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_a7111e90530d",
+          "value_exact": "37.3464"
+        },
+        {
+          "item_id": "exp_b95bdf5007c4",
+          "value_exact": "0.0428"
+        },
+        {
+          "item_id": "exp_fb247cbabd46",
+          "value_exact": "7.165"
+        },
+        {
+          "item_id": "exp_ee9015fb36a6",
+          "value_exact": "0.2557"
+        },
+        {
+          "item_id": "exp_d25b54e4f1be",
+          "value_exact": "11.3387"
+        },
+        {
+          "item_id": "exp_a772e8e66f68",
+          "value_exact": "0.1842"
+        },
+        {
+          "item_id": "exp_c9d3fa4bd08d",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_86caf0498477",
+          "value_exact": "3.1949"
+        },
+        {
+          "item_id": "exp_873080a841c8",
+          "value_exact": "0.7037"
+        },
+        {
+          "item_id": "exp_8c99b41058eb",
+          "value_exact": "47.9652"
+        },
+        {
+          "item_id": "exp_470ad94426f2",
+          "value_exact": "6.1511"
+        },
+        {
+          "item_id": "exp_89814f2eb7bc",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_121b3069bcff",
+          "value_exact": "0.3476"
+        },
+        {
+          "item_id": "exp_068e3455352c",
+          "value_exact": "8.6804"
+        },
+        {
+          "item_id": "exp_268f9c601b29",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_33c888165b5e",
+          "value_exact": "5.3806"
+        },
+        {
+          "item_id": "exp_7beb29c4f934",
+          "value_exact": "2.1228"
+        },
+        {
+          "item_id": "exp_466e146c08a8",
+          "value_exact": "0.1699"
+        },
+        {
+          "item_id": "exp_e5435b816470",
+          "value_exact": "1.9172"
+        },
+        {
+          "item_id": "exp_710c5f45a9a4",
+          "value_exact": "0.3004"
+        },
+        {
+          "item_id": "exp_40f55906b3ba",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_69eb76565640",
+          "value_exact": "0.2049"
+        },
+        {
+          "item_id": "exp_4f4fc897ba8b",
+          "value_exact": "14.8732"
+        },
+        {
+          "item_id": "exp_38df74359a3e",
+          "value_exact": "0.3341"
+        },
+        {
+          "item_id": "exp_d9ea030bd688",
+          "value_exact": "35.1272"
+        },
+        {
+          "item_id": "exp_357ccc3e017d",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_f6da329afc03",
+          "value_exact": "0.2971"
+        },
+        {
+          "item_id": "exp_d98c04dee192",
+          "value_exact": "68.4492"
+        },
+        {
+          "item_id": "exp_983b3d42d13e",
+          "value_exact": "15.2731"
+        },
+        {
+          "item_id": "exp_eb54750905a7",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_5834b069abfc",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_b70aacb3c621",
+          "value_exact": "0.3451"
+        },
+        {
+          "item_id": "exp_e65234bfb17a",
+          "value_exact": "84.9486"
+        },
+        {
+          "item_id": "exp_661169aa2862",
+          "value_exact": "1.9424"
+        },
+        {
+          "item_id": "exp_7ac1ba51d509",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_e3a09622ef04",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_defe499412b7",
+          "value_exact": "0.2338"
+        },
+        {
+          "item_id": "exp_c1105a36f147",
+          "value_exact": "2.1618"
+        },
+        {
+          "item_id": "exp_318562c90a52",
+          "value_exact": "0.43"
+        },
+        {
+          "item_id": "exp_fcb410ce6613",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_66d7f52ae961",
+          "value_exact": "37.703"
+        },
+        {
+          "item_id": "exp_818ad24f4b2f",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_83f1f25fc013",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_389320a12f32",
+          "value_exact": "0.3512"
+        },
+        {
+          "item_id": "exp_9b6f2724cdd3",
+          "value_exact": "244.1024"
+        },
+        {
+          "item_id": "exp_1876950aad8a",
+          "value_exact": "17.0975"
+        },
+        {
+          "item_id": "exp_bf6d2fb5c02c",
+          "value_exact": "10.6624"
+        },
+        {
+          "item_id": "exp_c06f12584277",
+          "value_exact": "0.6557"
+        },
+        {
+          "item_id": "exp_619cc465d195",
+          "value_exact": "3316.1079"
+        },
+        {
+          "item_id": "exp_1040762300fe",
+          "value_exact": "0.6673"
+        },
+        {
+          "item_id": "exp_548191f9bce1",
+          "value_exact": "479.2393"
+        },
+        {
+          "item_id": "exp_5320a918715b",
+          "value_exact": "1.1392"
+        },
+        {
+          "item_id": "exp_f6e572b1ace0",
+          "value_exact": "3.8782"
+        },
+        {
+          "item_id": "exp_528d61fad20e",
+          "value_exact": "143.7252"
+        },
+        {
+          "item_id": "exp_78536f5cd706",
+          "value_exact": "1.4896"
+        },
+        {
+          "item_id": "exp_ac63028d636a",
+          "value_exact": "1.4997"
+        },
+        {
+          "item_id": "exp_fcafb0c2437c",
+          "value_exact": "3.6855"
+        },
+        {
+          "item_id": "exp_17058e9e7ec4",
+          "value_exact": "4.2683"
+        },
+        {
+          "item_id": "exp_0a7aff601a81",
+          "value_exact": "1.0182"
+        },
+        {
+          "item_id": "exp_64d3dc7a825e",
+          "value_exact": "62.5995"
+        },
+        {
+          "item_id": "exp_d587531057cb",
+          "value_exact": "66.252"
+        },
+        {
+          "item_id": "exp_03dd8bb60172",
+          "value_exact": "83.6836"
+        },
+        {
+          "item_id": "exp_b199ccc923a8",
+          "value_exact": "0.596"
+        },
+        {
+          "item_id": "exp_6430e1aac0f1",
+          "value_exact": "1.9417"
+        },
+        {
+          "item_id": "exp_d3050b8b906f",
+          "value_exact": "310.6918"
+        },
+        {
+          "item_id": "exp_1902bb894322",
+          "value_exact": "2.9462"
+        },
+        {
+          "item_id": "exp_58e3eb856ec0",
+          "value_exact": "9.4146"
+        },
+        {
+          "item_id": "exp_c097aa200e89",
+          "value_exact": "30.806"
+        },
+        {
+          "item_id": "exp_2a98b19895c2",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_61e5f6fa8add",
+          "value_exact": "4.5811"
+        },
+        {
+          "item_id": "exp_66af3bd78beb",
+          "value_exact": "35.6086"
+        },
+        {
+          "item_id": "exp_2c27c4068b4f",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_33e503866273",
+          "value_exact": "91.7725"
+        },
+        {
+          "item_id": "exp_aab845f78438",
+          "value_exact": "1.0335"
+        },
+        {
+          "item_id": "exp_a505422cbdf3",
+          "value_exact": "23.1364"
+        },
+        {
+          "item_id": "exp_5513240aee81",
+          "value_exact": "2.6818"
+        },
+        {
+          "item_id": "exp_ec128c653b36",
+          "value_exact": "2.2831"
+        },
+        {
+          "item_id": "exp_65fb0710c2ba",
+          "value_exact": "38.8907"
+        },
+        {
+          "item_id": "exp_0690e49a420b",
+          "value_exact": "31.7077"
+        },
+        {
+          "item_id": "exp_74dc06ae193a",
+          "value_exact": "1.1081"
+        },
+        {
+          "item_id": "exp_8de2b6eb3be8",
+          "value_exact": "65.578"
+        },
+        {
+          "item_id": "exp_af111120f672",
+          "value_exact": "99.9441"
+        },
+        {
+          "item_id": "exp_2cc774d20a0e",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_5fd4f8a1c559",
+          "value_exact": "31.2018"
+        },
+        {
+          "item_id": "exp_e661c4cc2fcb",
+          "value_exact": "0.2325"
+        },
+        {
+          "item_id": "exp_df7d21c4431c",
+          "value_exact": "2.7917"
+        },
+        {
+          "item_id": "exp_03bd20c3bdd0",
+          "value_exact": "0.4291"
+        },
+        {
+          "item_id": "exp_8d61474806bd",
+          "value_exact": "0.8634"
+        },
+        {
+          "item_id": "exp_515a878ecfe2",
+          "value_exact": "4.3724"
+        },
+        {
+          "item_id": "exp_e238ac51c093",
+          "value_exact": "0.4321"
+        },
+        {
+          "item_id": "exp_95b018ea29c7",
+          "value_exact": "0.6928"
+        },
+        {
+          "item_id": "exp_16e5d1989d3c",
+          "value_exact": "48.2004"
+        },
+        {
+          "item_id": "exp_7ce402dc1263",
+          "value_exact": "191.8645"
+        },
+        {
+          "item_id": "exp_250757fc649a",
+          "value_exact": "245.2315"
+        },
+        {
+          "item_id": "exp_bde2d42f87a8",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_3de2c630f704",
+          "value_exact": "0.3514"
+        },
+        {
+          "item_id": "exp_2c1ce1c34929",
+          "value_exact": "27.1347"
+        },
+        {
+          "item_id": "exp_b2a339713edc",
+          "value_exact": "0.9004"
+        },
+        {
+          "item_id": "exp_56841a39205e",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_b60c3208811d",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_8348027a56a4",
+          "value_exact": "23.741"
+        },
+        {
+          "item_id": "exp_5e1621a1201c",
+          "value_exact": "0.2129"
+        },
+        {
+          "item_id": "exp_b8855a2d431e",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_6b7358459bf1",
+          "value_exact": "71.0743"
+        },
+        {
+          "item_id": "exp_675bf9e8b4b4",
+          "value_exact": "0.1473"
+        },
+        {
+          "item_id": "exp_59eecdcaa687",
+          "value_exact": "32.3963"
+        },
+        {
+          "item_id": "exp_2319147f7de2",
+          "value_exact": "37.5037"
+        },
+        {
+          "item_id": "exp_2906d3a728ba",
+          "value_exact": "3.5115"
+        },
+        {
+          "item_id": "exp_20927df80088",
+          "value_exact": "10.8829"
+        },
+        {
+          "item_id": "exp_73774998b716",
+          "value_exact": "88.3337"
+        },
+        {
+          "item_id": "exp_7178c757579f",
+          "value_exact": "1.0099"
+        },
+        {
+          "item_id": "exp_27a6a19b70ae",
+          "value_exact": "0.0569"
+        },
+        {
+          "item_id": "exp_333de1cda4c4",
+          "value_exact": "32.4624"
+        },
+        {
+          "item_id": "exp_b13bd747daf9",
+          "value_exact": "0.9707"
+        },
+        {
+          "item_id": "exp_a50ab57d789d",
+          "value_exact": "3.131"
+        },
+        {
+          "item_id": "exp_06e86f772ebb",
+          "value_exact": "85.0662"
+        },
+        {
+          "item_id": "exp_6c01f94a6f4d",
+          "value_exact": "0.716"
+        },
+        {
+          "item_id": "exp_71abb948bf18",
+          "value_exact": "1.8897"
+        },
+        {
+          "item_id": "exp_da16e4b6e2f0",
+          "value_exact": "0.9364"
+        },
+        {
+          "item_id": "exp_e21d75159475",
+          "value_exact": "0.4765"
+        },
+        {
+          "item_id": "exp_d6219a4c9691",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_d7f9f8f36d3e",
+          "value_exact": "0.8845"
+        },
+        {
+          "item_id": "exp_a9e8b614e3b4",
+          "value_exact": "7.8257"
+        },
+        {
+          "item_id": "exp_50e8525f8523",
+          "value_exact": "1.4325"
+        },
+        {
+          "item_id": "exp_2d662a418ac4",
+          "value_exact": "10.5102"
+        },
+        {
+          "item_id": "exp_492d4889df75",
+          "value_exact": "6.6068"
+        },
+        {
+          "item_id": "exp_5a64dcc45df8",
+          "value_exact": "0.3482"
+        },
+        {
+          "item_id": "exp_1c1935700254",
+          "value_exact": "26.6419"
+        },
+        {
+          "item_id": "exp_5f0cc98b8b93",
+          "value_exact": "2.0239"
+        },
+        {
+          "item_id": "exp_9be9e788378d",
+          "value_exact": "52.1043"
+        },
+        {
+          "item_id": "exp_9a0397a3d4ee",
+          "value_exact": "0.4735"
+        },
+        {
+          "item_id": "exp_769b26be4af0",
+          "value_exact": "3.3897"
+        },
+        {
+          "item_id": "exp_79209635976e",
+          "value_exact": "0.8387"
+        },
+        {
+          "item_id": "exp_d979ba7ae4c7",
+          "value_exact": "0.4862"
+        },
+        {
+          "item_id": "exp_bbaa8d164322",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_17d987d48962",
+          "value_exact": "1.1693"
+        },
+        {
+          "item_id": "exp_0ccb786d4f84",
+          "value_exact": "0.274"
+        },
+        {
+          "item_id": "exp_288bc5cfc0bf",
+          "value_exact": "29.9004"
+        },
+        {
+          "item_id": "exp_50135b03a220",
+          "value_exact": "76.2057"
+        },
+        {
+          "item_id": "exp_8d45dca4adfc",
+          "value_exact": "19.9384"
+        },
+        {
+          "item_id": "exp_0eeb36edec6b",
+          "value_exact": "3.2575"
+        },
+        {
+          "item_id": "exp_f134b8fd2f39",
+          "value_exact": "7.4057"
+        },
+        {
+          "item_id": "exp_8a4dc663940c",
+          "value_exact": "0.2186"
+        },
+        {
+          "item_id": "exp_5653fba1b1c6",
+          "value_exact": "0.3723"
+        },
+        {
+          "item_id": "exp_3b16780f563f",
+          "value_exact": "47.1589"
+        },
+        {
+          "item_id": "exp_deb0c909134d",
+          "value_exact": "15.0278"
+        },
+        {
+          "item_id": "exp_936124e67f6f",
+          "value_exact": "7.0374"
+        },
+        {
+          "item_id": "exp_952fe332f8c4",
+          "value_exact": "21.7977"
+        },
+        {
+          "item_id": "exp_0637a191c2f9",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_0435f03e1e18",
+          "value_exact": "3.3001"
+        },
+        {
+          "item_id": "exp_95e8d6fcf278",
+          "value_exact": "33.1993"
+        },
+        {
+          "item_id": "exp_28e355361862",
+          "value_exact": "0.9475"
+        },
+        {
+          "item_id": "exp_a6ab3bbfcfad",
+          "value_exact": "0.8728"
+        },
+        {
+          "item_id": "exp_2aa778de6b08",
+          "value_exact": "0.2255"
+        },
+        {
+          "item_id": "exp_545558b311e7",
+          "value_exact": "1.357"
+        },
+        {
+          "item_id": "exp_ad121dd2f68c",
+          "value_exact": "30.4027"
+        },
+        {
+          "item_id": "exp_199c9d90f756",
+          "value_exact": "0.1527"
+        },
+        {
+          "item_id": "exp_8b71bcf3a529",
+          "value_exact": "4.6006"
+        },
+        {
+          "item_id": "exp_3bf947e5b8d5",
+          "value_exact": "0.0211"
+        },
+        {
+          "item_id": "exp_c9c9c350a98a",
+          "value_exact": "69.7306"
+        },
+        {
+          "item_id": "exp_5b42d83371ab",
+          "value_exact": "1.5696"
+        },
+        {
+          "item_id": "exp_972eeed909f6",
+          "value_exact": "106.0139"
+        },
+        {
+          "item_id": "exp_740507fab7b3",
+          "value_exact": "2.3511"
+        },
+        {
+          "item_id": "exp_96f0b2e3ab20",
+          "value_exact": "300.7969"
+        },
+        {
+          "item_id": "exp_0bd63da758bc",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_1c288d6990e4",
+          "value_exact": "30.2439"
+        },
+        {
+          "item_id": "exp_b1e2c089b8d1",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_788b635a80b4",
+          "value_exact": "2.8632"
+        },
+        {
+          "item_id": "exp_67ddfd4262d5",
+          "value_exact": "20.4307"
+        },
+        {
+          "item_id": "exp_174bcbe48767",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_19f3d58c947e",
+          "value_exact": "2.6756"
+        },
+        {
+          "item_id": "exp_1533aeca1558",
+          "value_exact": "7.3954"
+        },
+        {
+          "item_id": "exp_2c48d417562a",
+          "value_exact": "0.365"
+        },
+        {
+          "item_id": "exp_150b2db1b551",
+          "value_exact": "0.3867"
+        },
+        {
+          "item_id": "exp_23ebfd08eabb",
+          "value_exact": "0.0729"
+        },
+        {
+          "item_id": "exp_de8ccb0561bc",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_fa5f4bcf69a8",
+          "value_exact": "3.0876"
+        },
+        {
+          "item_id": "exp_ece1845b1252",
+          "value_exact": "1.4524"
+        },
+        {
+          "item_id": "exp_686ee453222c",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_29c0fd7fbe5d",
+          "value_exact": "2.1662"
+        },
+        {
+          "item_id": "exp_171289b31469",
+          "value_exact": "5.7626"
+        },
+        {
+          "item_id": "exp_281415d13a96",
+          "value_exact": "17.048"
+        },
+        {
+          "item_id": "exp_2ab8aefd8727",
+          "value_exact": "2.1975"
+        },
+        {
+          "item_id": "exp_be0bc588a66b",
+          "value_exact": "0.185"
+        },
+        {
+          "item_id": "exp_924e299a7465",
+          "value_exact": "14.2599"
+        },
+        {
+          "item_id": "exp_0d6e00298f7d",
+          "value_exact": "5.9181"
+        },
+        {
+          "item_id": "exp_3393905b5c62",
+          "value_exact": "11.6483"
+        },
+        {
+          "item_id": "exp_3781c39ca3db",
+          "value_exact": "0.4554"
+        },
+        {
+          "item_id": "exp_f862fcfc9371",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_29f31795a84e",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_d87b3b528ae1",
+          "value_exact": "0.7139"
+        },
+        {
+          "item_id": "exp_55fcf8265095",
+          "value_exact": "0.4133"
+        },
+        {
+          "item_id": "exp_8b134bfc9d3d",
+          "value_exact": "0.3129"
+        },
+        {
+          "item_id": "exp_989b50104dc2",
+          "value_exact": "8.4124"
+        },
+        {
+          "item_id": "exp_6b3abf98261c",
+          "value_exact": "10.3574"
+        },
+        {
+          "item_id": "exp_da738728b70c",
+          "value_exact": "0.1697"
+        },
+        {
+          "item_id": "exp_459e2a09b5b8",
+          "value_exact": "27.192"
+        },
+        {
+          "item_id": "exp_1bf42c39fb44",
+          "value_exact": "19.498"
+        },
+        {
+          "item_id": "exp_2816c1b1bb0f",
+          "value_exact": "3.6318"
+        },
+        {
+          "item_id": "exp_3f66f003e602",
+          "value_exact": "3.3367"
+        },
+        {
+          "item_id": "exp_218d132887c5",
+          "value_exact": "26.2364"
+        },
+        {
+          "item_id": "exp_f58501be6c55",
+          "value_exact": "1.0225"
+        },
+        {
+          "item_id": "exp_23fe431ceee0",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_cbf6b081200b",
+          "value_exact": "258.7789"
+        },
+        {
+          "item_id": "exp_78653cc88623",
+          "value_exact": "13.2067"
+        },
+        {
+          "item_id": "exp_c2ea5a07e646",
+          "value_exact": "0.4423"
+        },
+        {
+          "item_id": "exp_3a97bc5155ed",
+          "value_exact": "0.2838"
+        },
+        {
+          "item_id": "exp_be760f926207",
+          "value_exact": "0.1519"
+        },
+        {
+          "item_id": "exp_e64e9cc93cf2",
+          "value_exact": "7.3194"
+        },
+        {
+          "item_id": "exp_bd973ca4f456",
+          "value_exact": "4.6753"
+        },
+        {
+          "item_id": "exp_613dbfe88964",
+          "value_exact": "202.5655"
+        },
+        {
+          "item_id": "exp_854e6e222748",
+          "value_exact": "2.0987"
+        },
+        {
+          "item_id": "exp_d5d6c077d41a",
+          "value_exact": "203.6025"
+        },
+        {
+          "item_id": "exp_57f018a9ccb2",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_dcedfd8b37e1",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_a6e5712f1aa2",
+          "value_exact": "44.7293"
+        },
+        {
+          "item_id": "exp_b1f50ad91855",
+          "value_exact": "0.3449"
+        },
+        {
+          "item_id": "exp_765b1443df9c",
+          "value_exact": "2.1417"
+        },
+        {
+          "item_id": "exp_beab3f78aab0",
+          "value_exact": "44.2565"
+        },
+        {
+          "item_id": "exp_3637bf0ce826",
+          "value_exact": "0.5648"
+        },
+        {
+          "item_id": "exp_1e03f1819fc0",
+          "value_exact": "0.4184"
+        },
+        {
+          "item_id": "exp_d54cfc3a3d75",
+          "value_exact": "38.3816"
+        },
+        {
+          "item_id": "exp_cd3e2373ab65",
+          "value_exact": "0.0551"
+        },
+        {
+          "item_id": "exp_8e0391c6196b",
+          "value_exact": "0.1909"
+        },
+        {
+          "item_id": "exp_5a5112dc5ef3",
+          "value_exact": "2.7766"
+        },
+        {
+          "item_id": "exp_7da63e1bbc72",
+          "value_exact": "1.573"
+        },
+        {
+          "item_id": "exp_4bf9ebd573af",
+          "value_exact": "14.8591"
+        },
+        {
+          "item_id": "exp_73ad415e10f3",
+          "value_exact": "22.9812"
+        },
+        {
+          "item_id": "exp_c5387d838c34",
+          "value_exact": "0.1771"
+        },
+        {
+          "item_id": "exp_1f32d4c2dddf",
+          "value_exact": "2.3033"
+        },
+        {
+          "item_id": "exp_76ad97bfe94f",
+          "value_exact": "45.7428"
+        },
+        {
+          "item_id": "exp_280457f5cb0e",
+          "value_exact": "158.0967"
+        },
+        {
+          "item_id": "exp_8e205c5d3bf7",
+          "value_exact": "0.6323"
+        },
+        {
+          "item_id": "exp_b3eee736000d",
+          "value_exact": "0.424"
+        },
+        {
+          "item_id": "exp_0260e9461c6b",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_2fd434b2a511",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_5b08aeb217da",
+          "value_exact": "2.212"
+        },
+        {
+          "item_id": "exp_ea43e1272901",
+          "value_exact": "32.9617"
+        },
+        {
+          "item_id": "exp_1968497f16e6",
+          "value_exact": "5.3809"
+        },
+        {
+          "item_id": "exp_d4b00680fbe7",
+          "value_exact": "84.0738"
+        },
+        {
+          "item_id": "exp_90ba94b22412",
+          "value_exact": "0.3449"
+        },
+        {
+          "item_id": "exp_a769e4a7a872",
+          "value_exact": "0.1667"
+        },
+        {
+          "item_id": "exp_7b71cc7c0c32",
+          "value_exact": "4.2958"
+        },
+        {
+          "item_id": "exp_6d4be3d7250f",
+          "value_exact": "3.042"
+        },
+        {
+          "item_id": "exp_5ce0cc9732d3",
+          "value_exact": "2.599"
+        },
+        {
+          "item_id": "exp_8c15f4d54045",
+          "value_exact": "0.8852"
+        },
+        {
+          "item_id": "exp_4f27b038ece2",
+          "value_exact": "1.928"
+        },
+        {
+          "item_id": "exp_20fbb2ab33e5",
+          "value_exact": "8.5115"
+        },
+        {
+          "item_id": "exp_50209fba7893",
+          "value_exact": "0.2366"
+        },
+        {
+          "item_id": "exp_321e20d7e196",
+          "value_exact": "50.2738"
+        },
+        {
+          "item_id": "exp_99b834087520",
+          "value_exact": "0.0587"
+        },
+        {
+          "item_id": "exp_e4af9060fe9e",
+          "value_exact": "22.1422"
+        },
+        {
+          "item_id": "exp_f4ddefbeee10",
+          "value_exact": "25.1122"
+        },
+        {
+          "item_id": "exp_a43155c52ece",
+          "value_exact": "8.9127"
+        },
+        {
+          "item_id": "exp_c8ffe304d20c",
+          "value_exact": "0.9433"
+        },
+        {
+          "item_id": "exp_da51d9a1aad7",
+          "value_exact": "66.2778"
+        },
+        {
+          "item_id": "exp_a0cdd193f838",
+          "value_exact": "7.3941"
+        },
+        {
+          "item_id": "exp_3284fed773b4",
+          "value_exact": "8.9306"
+        },
+        {
+          "item_id": "exp_91638ad85765",
+          "value_exact": "0.5246"
+        },
+        {
+          "item_id": "exp_818f1eeae2c3",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_1818b7791b24",
+          "value_exact": "15.9953"
+        },
+        {
+          "item_id": "exp_cd8483b5827a",
+          "value_exact": "0.1569"
+        },
+        {
+          "item_id": "exp_b9d16b72ac36",
+          "value_exact": "4.6226"
+        },
+        {
+          "item_id": "exp_8040af1ad7dd",
+          "value_exact": "0.2901"
+        },
+        {
+          "item_id": "exp_a42f8151704f",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_8ba6163b2ecc",
+          "value_exact": "0.111"
+        },
+        {
+          "item_id": "exp_7e848bd12a02",
+          "value_exact": "3.1153"
+        },
+        {
+          "item_id": "exp_651246499655",
+          "value_exact": "0.5852"
+        },
+        {
+          "item_id": "exp_2ef1afc5efc0",
+          "value_exact": "47.5222"
+        },
+        {
+          "item_id": "exp_282d39d803f6",
+          "value_exact": "63.696"
+        },
+        {
+          "item_id": "exp_11068ebfed25",
+          "value_exact": "3.4688"
+        },
+        {
+          "item_id": "exp_cb955cb86684",
+          "value_exact": "136.1055"
+        },
+        {
+          "item_id": "exp_68b88aa18cdf",
+          "value_exact": "32.6809"
+        },
+        {
+          "item_id": "exp_cb3f85f77c7d",
+          "value_exact": "32.0948"
+        },
+        {
+          "item_id": "exp_534f487425c7",
+          "value_exact": "38.1189"
+        },
+        {
+          "item_id": "exp_81d5a0a4c5d0",
+          "value_exact": "1.1872"
+        },
+        {
+          "item_id": "exp_ad46fac5985c",
+          "value_exact": "108.4563"
+        },
+        {
+          "item_id": "exp_b076dd2bbfa5",
+          "value_exact": "3.366"
+        },
+        {
+          "item_id": "exp_9c6196fb360c",
+          "value_exact": "13.5262"
+        },
+        {
+          "item_id": "exp_dfa584dd374a",
+          "value_exact": "0.6681"
+        },
+        {
+          "item_id": "exp_98d13f2522db",
+          "value_exact": "1730.019"
+        },
+        {
+          "item_id": "exp_690e379351f1",
+          "value_exact": "8.2921"
+        },
+        {
+          "item_id": "exp_afc5db772128",
+          "value_exact": "4.1791"
+        },
+        {
+          "item_id": "exp_0e2089238bac",
+          "value_exact": "53.339"
+        },
+        {
+          "item_id": "exp_8e8815b1df0d",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_4c2a7c811e80",
+          "value_exact": "12.6965"
+        },
+        {
+          "item_id": "exp_14b13f33c707",
+          "value_exact": "0.7959"
+        },
+        {
+          "item_id": "exp_9224306a5742",
+          "value_exact": "0.4212"
+        },
+        {
+          "item_id": "exp_8cb4451f9879",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_26b09363f2b1",
+          "value_exact": "23.4752"
+        },
+        {
+          "item_id": "exp_8dc002028141",
+          "value_exact": "4.4962"
+        },
+        {
+          "item_id": "exp_2b64bba2e39b",
+          "value_exact": "31.3871"
+        },
+        {
+          "item_id": "exp_136408b230b2",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_0b1a53be48d6",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_91a55dfeb4c5",
+          "value_exact": "100000"
+        },
+        {
+          "item_id": "exp_0f0ac2e65811",
+          "value_exact": "8.6242"
+        },
+        {
+          "item_id": "exp_bced1903a356",
+          "value_exact": "46.8593"
+        },
+        {
+          "item_id": "exp_e17b6f05e297",
+          "value_exact": "3.4553"
+        },
+        {
+          "item_id": "exp_57bd31609bc8",
+          "value_exact": "20.1503"
+        },
+        {
+          "item_id": "exp_c626d9963766",
+          "value_exact": "1.616"
+        }
+      ]
+    }
+  ]
+}

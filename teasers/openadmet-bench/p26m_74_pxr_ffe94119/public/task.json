@@ -1,0 +1,54 @@
+{
+  "task_id": "p26m_74_pxr_ffe94119",
+  "subtask": "zero_shot_medchem_sar_modification",
+  "endpoint": "PXR_pEC50",
+  "unit": "pEC50",
+  "direction": "lower_better",
+  "parent_compound": {
+    "smiles": "Cc1ccc(NS(=O)(=O)CCNC(=O)Nc2ccn(-c3ccc(C#N)cc3Cl)n2)cc1F",
+    "measured_value": 5.83,
+    "liability": "potent human PXR nuclear-receptor activation (CYP3A4 induction liability)"
+  },
+  "goal": "ablate PXR activation (reduce pEC50 to <= 3.8)",
+  "candidates": [
+    {
+      "candidate_id": "cand_1",
+      "smiles": "O=C(NCCS(=O)(=O)Nc1ccccc1)Nc1ccn(-c2ccccc2C(F)(F)F)n1"
+    },
+    {
+      "candidate_id": "cand_2",
+      "smiles": "O=C(NCCS(=O)(=O)Nc1ccccc1)Nc1ccn(-c2ccccc2Cl)n1"
+    },
+    {
+      "candidate_id": "cand_3",
+      "smiles": "Cc1ccc(NS(=O)(=O)CCNC(=O)Nc2ccn(-c3ccccc3)n2)cc1F"
+    },
+    {
+      "candidate_id": "cand_4",
+      "smiles": "N#Cc1cc(F)ccc1-n1ccc(NC(=O)NCCS(=O)(=O)Nc2ccccn2)n1"
+    },
+    {
+      "candidate_id": "cand_5",
+      "smiles": "Cc1ccc(NS(=O)(=O)CCNC(=O)Nc2ccn(-c3ccccc3Cl)n2)cc1F"
+    },
+    {
+      "candidate_id": "cand_6",
+      "smiles": "O=C(NCCS(=O)(=O)Nc1ccccc1)Nc1ccn(Cc2ccc(F)cc2)n1"
+    },
+    {
+      "candidate_id": "cand_7",
+      "smiles": "N#Cc1ccc(-n2ccc(NC(=O)NCCS(=O)(=O)Nc3ccccc3)n2)c(F)c1"
+    },
+    {
+      "candidate_id": "cand_8",
+      "smiles": "O=C(NCCS(=O)(=O)Nc1ccccc1)Nc1ccn(C2CCCCC2)n1"
+    }
+  ],
+  "output_format": {
+    "path": "./prediction.json",
+    "fields": [
+      "ranked_ids",
+      "rationale"
+    ]
+  }
+}

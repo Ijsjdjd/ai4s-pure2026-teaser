@@ -1,0 +1,12 @@
+{
+  "task_id": "p26ms_b01_8c921e7d",
+  "contributor": "Eawag",
+  "pub_date": "2026-10-01",
+  "difficulty_tier": "medium",
+  "true_name": "Pyrimethanil TP - M605F005 (2-anilinopyrimidine- 4,6- diyl)dimethanol)",
+  "true_smiles": "OCc1cc(CO)nc(Nc2ccccc2)n1",
+  "true_ik14": "ZKEBQPCQWMBCSM",
+  "formula": "C12H13N3O2",
+  "n_heavy": 17,
+  "n_rings": 2
+}

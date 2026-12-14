@@ -1,0 +1,49 @@
+{
+  "task_id": "p26-spid-ab02-pdl1-kd-k1",
+  "tier": "tier2_mutation_and_tradeoff",
+  "track": "mutation_k1_co_crystal_kd",
+  "cluster": "spid_2026_ab02",
+  "strict_cluster": "spid_2026_ab02",
+  "task_version": "2.0.0-pure2026",
+  "source_dataset": "Single-Molecule Antibody Interaction DMS Dataset (Apr 2026)",
+  "source_year": 2026,
+  "source_license": "Academic-Open (bioRxiv 2026.04.21.719857v1)",
+  "modality": "IgG (paired VH + VL, strict k=1 DMS)",
+  "zero_mutcount_shortcut": true,
+  "groups": [
+    {
+      "group_id": "g1",
+      "endpoint": "single_molecule_kd_nm",
+      "units": "nM",
+      "direction": "lower_first",
+      "weight": 1.0,
+      "n_items": 492
+    }
+  ],
+  "protocol_notes": "Strict single-point (k=1) CDR mutational scan (492 variants; zero mutation-count shortcut) measured by quantitative single-molecule binding assay against Human PD-L1. Lower KD_nM = tighter binding. Loss-of-function non-binders are tied at the censored detection ceiling 100,000 nM.",
+  "wt_anchor": {
+    "name": "WT_AB02",
+    "metric": "relative_reference",
+    "value": "WT baseline (excluded from targets.csv)",
+    "heavy": "EVQLVESGGGLVQPGGSLRLSCAASGFTFSDSWIHWVRQAPGKGLEWVAWISPYGGSTYYADSVKGRFTISADTSKNTAYLQMNSLRAEDTAVYYCARRHWPGGFDYWGQGTLVTVSS",
+    "light": "DIQMTQSPSSLSASVGDRVTITCRASQDVSTAVAWYQQKPGKAPKLLIYSASFLYSGVPSRFSGSGSGTDFTLTISSLQPEDFATYYCQQYLYHPATFGQGTKVEIK"
+  },
+  "antigens": [
+    {
+      "name": "Human PD-L1",
+      "description": "Bound antigen chain matching chain A in wt_complex_bare.pdb",
+      "source": "wt_complex_bare.pdb chain A",
+      "sequence": "AFTVTVPKDLYVVEYGSNMTIECKFPVEKELDLAALIVYWEMEDKNIIQFVHGEEVQHSSYRQRARLLKDQLSLGNAALQITDVKLQDAGVYRCMISYGGADYKRITVKVNAP"
+    }
+  ],
+  "campaign_cluster": "spid_2026_ab02",
+  "wt_complex_structure": {
+    "path": "structures/wt_complex_bare.pdb",
+    "chains": {
+      "H": "WT VH Fv (1-based matching vh_sequence)",
+      "L": "WT VL Fv (1-based matching vl_sequence)",
+      "A": "Bound target antigen"
+    },
+    "sanitization": "Heavy atoms only (0 H, 0 REMARK/HEADER/ANISOU, occupancy=1.00, B-factor=0.00)"
+  }
+}

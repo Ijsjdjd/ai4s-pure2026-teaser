@@ -1,0 +1,56 @@
+{
+  "campaign_id": "qctrap_v2_01_edge_row_h_rbd270",
+  "title": "Pure-2026 Wet-Lab Screening Campaign (qctrap_v2_01_edge_row_h_rbd270)",
+  "modality": "DeNovo",
+  "n_candidates": 270,
+  "budget": 299.0,
+  "max_rounds": 6,
+  "assays": [
+    {
+      "name": "Expressed",
+      "stage": 1,
+      "cost": 1.0,
+      "value_type": "category",
+      "unit": "Yes/No",
+      "direction": "pass_required",
+      "description": "Soluble expression check"
+    },
+    {
+      "name": "BLI_Binding_Screen",
+      "stage": 2,
+      "cost": 3.0,
+      "value_type": "category",
+      "unit": "None/Weak/Medium/Strong",
+      "direction": "info",
+      "description": "Single-concentration BLI qualitative binding screen"
+    },
+    {
+      "name": "Kinetic_KD_nM",
+      "stage": 3,
+      "cost": 12.0,
+      "value_type": "float",
+      "unit": "nM",
+      "direction": "lower_better",
+      "description": "Full multi-concentration BLI/SPR kinetic KD (nM; NB if non-binder)"
+    }
+  ],
+  "tpp_conditions": [
+    {
+      "assay": "Expressed",
+      "op": "==",
+      "threshold": "Yes",
+      "label": "Soluble expression confirmed"
+    },
+    {
+      "assay": "Kinetic_KD_nM",
+      "op": "<=",
+      "threshold": 10.0,
+      "label": "High-affinity kinetic KD <= 10.0 nM"
+    }
+  ],
+  "primary_rank_assay": "Kinetic_KD_nM",
+  "primary_rank_direction": "lower_better",
+  "target_antigen": "anonymized_target",
+  "source": "anonymized",
+  "notes": "Standard 96-well wet-lab screening campaign with column-12 plate controls and duplicate wells."
+}

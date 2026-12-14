@@ -1,0 +1,946 @@
+{
+  "residue_scores": [
+    {
+      "res_id": 1,
+      "score": 0.0
+    },
+    {
+      "res_id": 2,
+      "score": 0.0
+    },
+    {
+      "res_id": 3,
+      "score": 0.0
+    },
+    {
+      "res_id": 4,
+      "score": 0.0
+    },
+    {
+      "res_id": 5,
+      "score": 0.0
+    },
+    {
+      "res_id": 6,
+      "score": 0.0
+    },
+    {
+      "res_id": 7,
+      "score": 0.0
+    },
+    {
+      "res_id": 8,
+      "score": 0.0
+    },
+    {
+      "res_id": 9,
+      "score": 0.0
+    },
+    {
+      "res_id": 10,
+      "score": 0.0
+    },
+    {
+      "res_id": 11,
+      "score": 0.0
+    },
+    {
+      "res_id": 12,
+      "score": 0.0
+    },
+    {
+      "res_id": 13,
+      "score": 0.0
+    },
+    {
+      "res_id": 14,
+      "score": 0.0
+    },
+    {
+      "res_id": 15,
+      "score": 0.0
+    },
+    {
+      "res_id": 16,
+      "score": 0.0
+    },
+    {
+      "res_id": 17,
+      "score": 0.0
+    },
+    {
+      "res_id": 18,
+      "score": 0.0
+    },
+    {
+      "res_id": 19,
+      "score": 0.0
+    },
+    {
+      "res_id": 20,
+      "score": 0.0
+    },
+    {
+      "res_id": 21,
+      "score": 0.0
+    },
+    {
+      "res_id": 22,
+      "score": 0.0
+    },
+    {
+      "res_id": 23,
+      "score": 1.0
+    },
+    {
+      "res_id": 24,
+      "score": 1.0
+    },
+    {
+      "res_id": 25,
+      "score": 0.0
+    },
+    {
+      "res_id": 26,
+      "score": 0.0
+    },
+    {
+      "res_id": 27,
+      "score": 1.0
+    },
+    {
+      "res_id": 28,
+      "score": 1.0
+    },
+    {
+      "res_id": 29,
+      "score": 0.0
+    },
+    {
+      "res_id": 30,
+      "score": 0.0
+    },
+    {
+      "res_id": 31,
+      "score": 1.0
+    },
+    {
+      "res_id": 32,
+      "score": 1.0
+    },
+    {
+      "res_id": 33,
+      "score": 0.0
+    },
+    {
+      "res_id": 34,
+      "score": 1.0
+    },
+    {
+      "res_id": 35,
+      "score": 1.0
+    },
+    {
+      "res_id": 36,
+      "score": 0.0
+    },
+    {
+      "res_id": 37,
+      "score": 0.0
+    },
+    {
+      "res_id": 38,
+      "score": 0.0
+    },
+    {
+      "res_id": 39,
+      "score": 0.0
+    },
+    {
+      "res_id": 40,
+      "score": 0.0
+    },
+    {
+      "res_id": 41,
+      "score": 0.0
+    },
+    {
+      "res_id": 42,
+      "score": 0.0
+    },
+    {
+      "res_id": 43,
+      "score": 0.0
+    },
+    {
+      "res_id": 44,
+      "score": 0.0
+    },
+    {
+      "res_id": 45,
+      "score": 0.0
+    },
+    {
+      "res_id": 46,
+      "score": 0.0
+    },
+    {
+      "res_id": 47,
+      "score": 0.0
+    },
+    {
+      "res_id": 48,
+      "score": 0.0
+    },
+    {
+      "res_id": 49,
+      "score": 1.0
+    },
+    {
+      "res_id": 50,
+      "score": 0.0
+    },
+    {
+      "res_id": 51,
+      "score": 0.0
+    },
+    {
+      "res_id": 52,
+      "score": 1.0
+    },
+    {
+      "res_id": 53,
+      "score": 0.0
+    },
+    {
+      "res_id": 54,
+      "score": 0.0
+    },
+    {
+      "res_id": 55,
+      "score": 1.0
+    },
+    {
+      "res_id": 56,
+      "score": 1.0
+    },
+    {
+      "res_id": 57,
+      "score": 0.0
+    },
+    {
+      "res_id": 58,
+      "score": 1.0
+    },
+    {
+      "res_id": 59,
+      "score": 1.0
+    },
+    {
+      "res_id": 60,
+      "score": 1.0
+    },
+    {
+      "res_id": 61,
+      "score": 0.0
+    },
+    {
+      "res_id": 62,
+      "score": 0.0
+    },
+    {
+      "res_id": 63,
+      "score": 1.0
+    },
+    {
+      "res_id": 64,
+      "score": 0.0
+    },
+    {
+      "res_id": 65,
+      "score": 0.0
+    },
+    {
+      "res_id": 66,
+      "score": 0.0
+    },
+    {
+      "res_id": 67,
+      "score": 0.0
+    },
+    {
+      "res_id": 68,
+      "score": 0.0
+    },
+    {
+      "res_id": 69,
+      "score": 0.0
+    },
+    {
+      "res_id": 70,
+      "score": 0.0
+    },
+    {
+      "res_id": 71,
+      "score": 0.0
+    },
+    {
+      "res_id": 72,
+      "score": 0.0
+    },
+    {
+      "res_id": 73,
+      "score": 0.0
+    },
+    {
+      "res_id": 74,
+      "score": 0.0
+    },
+    {
+      "res_id": 75,
+      "score": 0.0
+    },
+    {
+      "res_id": 76,
+      "score": 0.0
+    },
+    {
+      "res_id": 77,
+      "score": 0.0
+    },
+    {
+      "res_id": 78,
+      "score": 0.0
+    },
+    {
+      "res_id": 79,
+      "score": 0.0
+    },
+    {
+      "res_id": 80,
+      "score": 0.0
+    },
+    {
+      "res_id": 81,
+      "score": 0.0
+    },
+    {
+      "res_id": 82,
+      "score": 0.0
+    },
+    {
+      "res_id": 83,
+      "score": 0.0
+    },
+    {
+      "res_id": 84,
+      "score": 0.0
+    },
+    {
+      "res_id": 85,
+      "score": 0.0
+    },
+    {
+      "res_id": 86,
+      "score": 0.0
+    },
+    {
+      "res_id": 87,
+      "score": 0.0
+    },
+    {
+      "res_id": 88,
+      "score": 0.0
+    },
+    {
+      "res_id": 89,
+      "score": 0.0
+    },
+    {
+      "res_id": 90,
+      "score": 0.0
+    },
+    {
+      "res_id": 91,
+      "score": 0.0
+    },
+    {
+      "res_id": 92,
+      "score": 0.0
+    },
+    {
+      "res_id": 93,
+      "score": 0.0
+    },
+    {
+      "res_id": 94,
+      "score": 0.0
+    },
+    {
+      "res_id": 95,
+      "score": 0.0
+    },
+    {
+      "res_id": 96,
+      "score": 0.0
+    },
+    {
+      "res_id": 97,
+      "score": 0.0
+    },
+    {
+      "res_id": 98,
+      "score": 0.0
+    },
+    {
+      "res_id": 99,
+      "score": 0.0
+    },
+    {
+      "res_id": 100,
+      "score": 0.0
+    },
+    {
+      "res_id": 101,
+      "score": 0.0
+    },
+    {
+      "res_id": 102,
+      "score": 0.0
+    },
+    {
+      "res_id": 103,
+      "score": 0.0
+    },
+    {
+      "res_id": 104,
+      "score": 0.0
+    },
+    {
+      "res_id": 105,
+      "score": 0.0
+    },
+    {
+      "res_id": 106,
+      "score": 0.0
+    },
+    {
+      "res_id": 107,
+      "score": 0.0
+    },
+    {
+      "res_id": 108,
+      "score": 0.0
+    },
+    {
+      "res_id": 109,
+      "score": 0.0
+    },
+    {
+      "res_id": 110,
+      "score": 0.0
+    },
+    {
+      "res_id": 111,
+      "score": 0.0
+    },
+    {
+      "res_id": 112,
+      "score": 0.0
+    },
+    {
+      "res_id": 113,
+      "score": 0.0
+    },
+    {
+      "res_id": 114,
+      "score": 0.0
+    },
+    {
+      "res_id": 115,
+      "score": 0.0
+    },
+    {
+      "res_id": 116,
+      "score": 0.0
+    },
+    {
+      "res_id": 117,
+      "score": 0.0
+    },
+    {
+      "res_id": 118,
+      "score": 0.0
+    },
+    {
+      "res_id": 119,
+      "score": 0.0
+    },
+    {
+      "res_id": 120,
+      "score": 0.0
+    },
+    {
+      "res_id": 121,
+      "score": 0.0
+    },
+    {
+      "res_id": 122,
+      "score": 0.0
+    },
+    {
+      "res_id": 123,
+      "score": 0.0
+    },
+    {
+      "res_id": 124,
+      "score": 0.0
+    },
+    {
+      "res_id": 125,
+      "score": 0.0
+    },
+    {
+      "res_id": 126,
+      "score": 0.0
+    },
+    {
+      "res_id": 127,
+      "score": 0.0
+    },
+    {
+      "res_id": 128,
+      "score": 0.0
+    },
+    {
+      "res_id": 129,
+      "score": 0.0
+    },
+    {
+      "res_id": 130,
+      "score": 0.0
+    },
+    {
+      "res_id": 131,
+      "score": 0.0
+    },
+    {
+      "res_id": 132,
+      "score": 0.0
+    },
+    {
+      "res_id": 133,
+      "score": 0.0
+    },
+    {
+      "res_id": 134,
+      "score": 0.0
+    },
+    {
+      "res_id": 135,
+      "score": 0.0
+    },
+    {
+      "res_id": 136,
+      "score": 0.0
+    },
+    {
+      "res_id": 137,
+      "score": 0.0
+    },
+    {
+      "res_id": 138,
+      "score": 0.0
+    },
+    {
+      "res_id": 139,
+      "score": 0.0
+    },
+    {
+      "res_id": 140,
+      "score": 0.0
+    },
+    {
+      "res_id": 141,
+      "score": 0.0
+    },
+    {
+      "res_id": 142,
+      "score": 0.0
+    },
+    {
+      "res_id": 143,
+      "score": 0.0
+    },
+    {
+      "res_id": 144,
+      "score": 0.0
+    },
+    {
+      "res_id": 145,
+      "score": 0.0
+    },
+    {
+      "res_id": 146,
+      "score": 0.0
+    },
+    {
+      "res_id": 147,
+      "score": 0.0
+    },
+    {
+      "res_id": 148,
+      "score": 0.0
+    },
+    {
+      "res_id": 149,
+      "score": 0.0
+    },
+    {
+      "res_id": 150,
+      "score": 0.0
+    },
+    {
+      "res_id": 151,
+      "score": 0.0
+    },
+    {
+      "res_id": 152,
+      "score": 0.0
+    },
+    {
+      "res_id": 153,
+      "score": 0.0
+    },
+    {
+      "res_id": 154,
+      "score": 0.0
+    },
+    {
+      "res_id": 155,
+      "score": 0.0
+    },
+    {
+      "res_id": 156,
+      "score": 0.0
+    },
+    {
+      "res_id": 157,
+      "score": 0.0
+    },
+    {
+      "res_id": 158,
+      "score": 0.0
+    },
+    {
+      "res_id": 159,
+      "score": 0.0
+    },
+    {
+      "res_id": 160,
+      "score": 0.0
+    },
+    {
+      "res_id": 161,
+      "score": 0.0
+    },
+    {
+      "res_id": 162,
+      "score": 0.0
+    },
+    {
+      "res_id": 163,
+      "score": 0.0
+    },
+    {
+      "res_id": 164,
+      "score": 0.0
+    },
+    {
+      "res_id": 165,
+      "score": 0.0
+    },
+    {
+      "res_id": 166,
+      "score": 0.0
+    },
+    {
+      "res_id": 167,
+      "score": 0.0
+    },
+    {
+      "res_id": 168,
+      "score": 0.0
+    },
+    {
+      "res_id": 169,
+      "score": 0.0
+    },
+    {
+      "res_id": 170,
+      "score": 0.0
+    },
+    {
+      "res_id": 171,
+      "score": 0.0
+    },
+    {
+      "res_id": 172,
+      "score": 0.0
+    },
+    {
+      "res_id": 173,
+      "score": 0.0
+    },
+    {
+      "res_id": 174,
+      "score": 0.0
+    },
+    {
+      "res_id": 175,
+      "score": 0.0
+    },
+    {
+      "res_id": 176,
+      "score": 0.0
+    },
+    {
+      "res_id": 177,
+      "score": 0.0
+    },
+    {
+      "res_id": 178,
+      "score": 0.0
+    },
+    {
+      "res_id": 179,
+      "score": 0.0
+    },
+    {
+      "res_id": 180,
+      "score": 0.0
+    },
+    {
+      "res_id": 181,
+      "score": 0.0
+    },
+    {
+      "res_id": 182,
+      "score": 0.0
+    },
+    {
+      "res_id": 183,
+      "score": 0.0
+    },
+    {
+      "res_id": 184,
+      "score": 0.0
+    },
+    {
+      "res_id": 185,
+      "score": 0.0
+    },
+    {
+      "res_id": 186,
+      "score": 0.0
+    },
+    {
+      "res_id": 187,
+      "score": 0.0
+    },
+    {
+      "res_id": 188,
+      "score": 1.0
+    },
+    {
+      "res_id": 189,
+      "score": 1.0
+    },
+    {
+      "res_id": 190,
+      "score": 0.0
+    },
+    {
+      "res_id": 191,
+      "score": 0.0
+    },
+    {
+      "res_id": 192,
+      "score": 1.0
+    },
+    {
+      "res_id": 193,
+      "score": 0.0
+    },
+    {
+      "res_id": 194,
+      "score": 0.0
+    },
+    {
+      "res_id": 195,
+      "score": 0.0
+    },
+    {
+      "res_id": 196,
+      "score": 0.0
+    },
+    {
+      "res_id": 197,
+      "score": 0.0
+    },
+    {
+      "res_id": 198,
+      "score": 0.0
+    },
+    {
+      "res_id": 199,
+      "score": 0.0
+    },
+    {
+      "res_id": 200,
+      "score": 0.0
+    },
+    {
+      "res_id": 201,
+      "score": 0.0
+    },
+    {
+      "res_id": 202,
+      "score": 0.0
+    },
+    {
+      "res_id": 203,
+      "score": 0.0
+    },
+    {
+      "res_id": 204,
+      "score": 0.0
+    },
+    {
+      "res_id": 205,
+      "score": 0.0
+    }
+  ],
+  "top_poses": [
+    {
+      "rank": 1,
+      "epitope_res_ids": [
+        23,
+        24,
+        27,
+        28,
+        31,
+        32,
+        34,
+        35,
+        49,
+        52,
+        55,
+        56,
+        58,
+        59,
+        60,
+        63,
+        188,
+        189,
+        192
+      ]
+    },
+    {
+      "rank": 2,
+      "epitope_res_ids": [
+        23,
+        24,
+        27,
+        28,
+        31,
+        32,
+        34,
+        35,
+        49,
+        52,
+        55,
+        56,
+        58,
+        59,
+        60,
+        63,
+        188,
+        189,
+        192
+      ]
+    },
+    {
+      "rank": 3,
+      "epitope_res_ids": [
+        23,
+        24,
+        27,
+        28,
+        31,
+        32,
+        34,
+        35,
+        49,
+        52,
+        55,
+        56,
+        58,
+        59,
+        60,
+        63,
+        188,
+        189,
+        192
+      ]
+    },
+    {
+      "rank": 4,
+      "epitope_res_ids": [
+        23,
+        24,
+        27,
+        28,
+        31,
+        32,
+        34,
+        35,
+        49,
+        52,
+        55,
+        56,
+        58,
+        59,
+        60,
+        63,
+        188,
+        189,
+        192
+      ]
+    },
+    {
+      "rank": 5,
+      "epitope_res_ids": [
+        23,
+        24,
+        27,
+        28,
+        31,
+        32,
+        34,
+        35,
+        49,
+        52,
+        55,
+        56,
+        58,
+        59,
+        60,
+        63,
+        188,
+        189,
+        192
+      ]
+    }
+  ]
+}

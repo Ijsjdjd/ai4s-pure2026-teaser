@@ -1,0 +1,12 @@
+{
+  "task_id": "p26ms_b30_e1a013bb",
+  "contributor": "Eawag",
+  "pub_date": "2026-10-01",
+  "difficulty_tier": "ultra_hard",
+  "true_name": "Rimsulfuron_Metabolite_2",
+  "true_smiles": "CCS(=O)(=O)c1cccnc1Nc1nc(OC)cc(OC)n1",
+  "true_ik14": "AFOZBVKCZXHDER",
+  "formula": "C13H16N4O4S",
+  "n_heavy": 22,
+  "n_rings": 2
+}

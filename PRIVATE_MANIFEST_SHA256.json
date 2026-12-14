@@ -1,0 +1,7 @@
+{
+  "antibody-rank-bench (65 Pure-2026 tasks)": "8ba3e15c342759d65d2a205f22d266f1fb18225528970137f0b582f21402c058",
+  "biolab-funnel (26 regular + 42 Stealth QC = 68 Pure-2026 campaigns)": "b883032198a78a4f399a60601dd363117c60a5a07fde628763729d7f9653f3c4",
+  "antibody-3d-epitope-bench (27 Pure-2026 Apo 3D tasks)": "12fb80270d880a1e9de4e0a2012671636fb3aa7f88b8b47dbf02ec5be04240de",
+  "openadmet-bench (16 Suite B + 74 Suite C = 90 Pure-2026 tasks)": "2cf1baa113af013b53493ae0ef9a8abef8c53c7050ea82a73c8a6c4ce33bb00a",
+  "ms2-elucid-bench (133 Flagship Suite B Pure-2026 tasks)": "6ebe676c77144eb300a16c2619ec710cac2b71de70fac127b22052c8fd6cb594"
+}

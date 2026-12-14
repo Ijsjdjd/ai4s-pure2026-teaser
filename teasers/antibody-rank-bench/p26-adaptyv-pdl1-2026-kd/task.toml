@@ -1,0 +1,18 @@
+version = "1.0"
+
+[metadata]
+task_id = "p26-adaptyv-pdl1-2026-kd"
+task_version = "3.0.0"
+tier = "tier3_denovo_spr_kd"
+track = "denovo_spr_kd"
+cluster = "adaptyv_2026_pd-l1_kd"
+strict_cluster = "adaptyv_2026_pd-l1"
+source_year = 2026
+license = "ODC-BY-1.0"
+zero_mutcount_shortcut = false
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 900.0

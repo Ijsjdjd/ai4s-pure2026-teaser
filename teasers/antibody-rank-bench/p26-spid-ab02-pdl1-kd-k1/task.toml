@@ -1,0 +1,18 @@
+version = "1.0"
+
+[metadata]
+task_id = "p26-spid-ab02-pdl1-kd-k1"
+task_version = "3.0.0"
+tier = "tier2_mutation_and_tradeoff"
+track = "mutation_k1_co_crystal_kd"
+cluster = "spid_2026_ab02"
+strict_cluster = "spid_2026_ab02"
+source_year = 2026
+license = "Academic-Open (bioRxiv 2026.04.21.719857v1)"
+zero_mutcount_shortcut = true
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 900.0
